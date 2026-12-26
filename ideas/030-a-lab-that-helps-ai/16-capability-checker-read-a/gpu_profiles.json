@@ -1,0 +1,49 @@
+{
+  "profiles": [
+    {
+      "name": "Aurora-V4",
+      "vram_gb": 8,
+      "max_width": 3840,
+      "max_height": 2160,
+      "max_bit_depth": 10,
+      "codecs": {
+        "h264": {"decode": true, "encode": true, "max_bit_depth": 8},
+        "hevc": {"decode": true, "encode": true, "max_bit_depth": 10},
+        "vp9": {"decode": true, "encode": false, "max_bit_depth": 10},
+        "av1": {"decode": true, "encode": false, "max_bit_depth": 10},
+        "labraw": {"decode": false, "encode": false, "max_bit_depth": 0}
+      },
+      "tip": "Use HEVC 10b 4K for fast AI dataset export."
+    },
+    {
+      "name": "Pinecone-S2",
+      "vram_gb": 4,
+      "max_width": 1920,
+      "max_height": 1080,
+      "max_bit_depth": 8,
+      "codecs": {
+        "h264": {"decode": true, "encode": true, "max_bit_depth": 8},
+        "hevc": {"decode": true, "encode": false, "max_bit_depth": 8},
+        "vp9": {"decode": false, "encode": false, "max_bit_depth": 0},
+        "av1": {"decode": false, "encode": false, "max_bit_depth": 0},
+        "labraw": {"decode": false, "encode": false, "max_bit_depth": 0}
+      },
+      "tip": "Stick to H264 8b 1080p on this compact lab node."
+    },
+    {
+      "name": "Tinsel-X9",
+      "vram_gb": 16,
+      "max_width": 7680,
+      "max_height": 4320,
+      "max_bit_depth": 12,
+      "codecs": {
+        "h264": {"decode": true, "encode": true, "max_bit_depth": 10},
+        "hevc": {"decode": true, "encode": true, "max_bit_depth": 12},
+        "vp9": {"decode": true, "encode": true, "max_bit_depth": 10},
+        "av1": {"decode": true, "encode": true, "max_bit_depth": 10},
+        "labraw": {"decode": true, "encode": false, "max_bit_depth": 12}
+      },
+      "tip": "Full 4K AV1 & HEVC ready; LabRaw is decode-only."
+    }
+  ]
+}
