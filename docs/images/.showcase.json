@@ -1,59 +1,72 @@
 {
+ "config_sha256": "b73dbd7c0a5f2c9dbb5989762a572739e24a347346ab87ef2c40496d79c88421",
  "evidence": {
-  "config_sha256": "8e2095fe853cdae8c9e74994b5bd65d7a4e73874e868a05191cd47c28dbcd668",
+  "config_sha256": "b73dbd7c0a5f2c9dbb5989762a572739e24a347346ab87ef2c40496d79c88421",
   "inputs": {
-   "description": "Ideas from the audience, built live by a swarm of AI coding sessions on the CompleteTech stream",
+   "description": "Build terminal programs live from CompleteTech stream viewers' ideas with a swarm of AI coding sessions.",
    "icon_sha256": "570ad64ecf6bd81b6f38fa2143c6eda263e65e9f22f7a9d20add5733f94def2a",
    "language": "Python",
    "license": "MIT",
-   "override_sha256": null,
+   "override_sha256": "8b9f6560f4807a01b51272dea2643e4a6ab7d8ab80cb7e685be089a698620d04",
    "owner": "CompleteTech-Streaming",
    "repo": "audience-ideas",
    "topics": [],
    "type": "workspace",
    "visibility": "public"
   },
-  "missing": [
-   "generation:docs/images/banner.png",
-   "generation:docs/images/card.svg",
-   "staged:README.md",
-   "staged:docs/images/banner.png",
-   "staged:docs/images/card.svg"
-  ],
+  "missing": [],
   "outputs": {
    "README.md": {
     "sha256": "8bc548f8677616a5d70db003a7d5fc553b4038b4f7daf93c99a21c619eba87ed"
    },
    "docs/images/banner.png": {
-    "sha256": "0f9601a7d5710ecb3f546cecd16417ab87d7d398b8fba94618039d04e317b3ce"
+    "sha256": "0126c24735f98d79f3aec9402daa385a89910bde3c549f9cdc3919e379362005"
    },
    "docs/images/card.svg": {
-    "sha256": "2fd0b886621ea19de071accedaec5edeef87e9438dffc48a8af4d9217751def7"
+    "sha256": "1d7def476147eafdab89345c260f87272740c93e52824bad1e3f1cbee57fcbc7"
    }
   },
   "pending_jobs": false,
   "scope": "recorded-outputs",
   "version": 1
  },
+ "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
+ "inputs": {
+  "description": "Build terminal programs live from CompleteTech stream viewers' ideas with a swarm of AI coding sessions.",
+  "icon_sha256": "570ad64ecf6bd81b6f38fa2143c6eda263e65e9f22f7a9d20add5733f94def2a",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": "8b9f6560f4807a01b51272dea2643e4a6ab7d8ab80cb7e685be089a698620d04",
+  "owner": "CompleteTech-Streaming",
+  "repo": "audience-ideas",
+  "topics": [],
+  "type": "workspace",
+  "visibility": "public"
+ },
  "outputs": {
   "README.md": {
    "bytes": 3319,
-   "fingerprint": "d699efaaebe6873af9bdfb643e7bac691b8a6e3bd5f10d587027b820f772c607",
+   "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
    "repository_id": 1512080320,
-   "sha256": "8bc548f8677616a5d70db003a7d5fc553b4038b4f7daf93c99a21c619eba87ed",
-   "staged_description": {
-    "live_description_sha256": "dd76c2a576df4e9f4b820333100a6144b4607283d1273f9c8d457ead23bea334",
-    "sha256": "ce3b202e1cf522eac347ad5fa99aa919f4535a75d4a2cf4da4c0859655a78261",
-    "text": "Build terminal programs live from CompleteTech stream viewers' ideas with a swarm of AI coding sessions."
-   },
-   "tagline_sha256": "340f1c3ab91f8fd49b43aec8499c81ec651d2a2e6892b5105cc90ad04703ea85"
+   "sha256": "8bc548f8677616a5d70db003a7d5fc553b4038b4f7daf93c99a21c619eba87ed"
   },
   "banner.png": {
-   "bytes": 145866,
+   "bytes": 149413,
    "chips": [
     {
      "box": [
       520,
+      257.9,
+      108.6,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Built live"
+    },
+    {
+     "box": [
+      640.6,
       257.9,
       96.1,
       38
@@ -64,7 +77,7 @@
     },
     {
      "box": [
-      628.1,
+      748.7,
       257.9,
       63.6,
       38
@@ -74,7 +87,7 @@
      "text": "MIT"
     }
    ],
-   "fingerprint": "92b004b7b02382aa6c37c1a55b06fb8c407f785416a3432ca875f11f8a70c324",
+   "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
    "icon_source": "repo",
    "px": [
     2560,
@@ -82,32 +95,22 @@
    ],
    "repository_id": 1512080320,
    "scale": 2,
-   "sha256": "0f9601a7d5710ecb3f546cecd16417ab87d7d398b8fba94618039d04e317b3ce",
-   "staged_description": {
-    "live_description_sha256": "dd76c2a576df4e9f4b820333100a6144b4607283d1273f9c8d457ead23bea334",
-    "sha256": "ce3b202e1cf522eac347ad5fa99aa919f4535a75d4a2cf4da4c0859655a78261",
-    "text": "Build terminal programs live from CompleteTech stream viewers' ideas with a swarm of AI coding sessions."
-   }
+   "sha256": "0126c24735f98d79f3aec9402daa385a89910bde3c549f9cdc3919e379362005"
   },
   "card.svg": {
-   "bytes": 22324,
-   "fingerprint": "92b004b7b02382aa6c37c1a55b06fb8c407f785416a3432ca875f11f8a70c324",
+   "bytes": 23603,
+   "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
    "repository_id": 1512080320,
-   "sha256": "2fd0b886621ea19de071accedaec5edeef87e9438dffc48a8af4d9217751def7",
-   "staged_description": {
-    "live_description_sha256": "dd76c2a576df4e9f4b820333100a6144b4607283d1273f9c8d457ead23bea334",
-    "sha256": "ce3b202e1cf522eac347ad5fa99aa919f4535a75d4a2cf4da4c0859655a78261",
-    "text": "Build terminal programs live from CompleteTech stream viewers' ideas with a swarm of AI coding sessions."
-   }
+   "sha256": "1d7def476147eafdab89345c260f87272740c93e52824bad1e3f1cbee57fcbc7"
   }
  },
  "provenance": {
-  "fingerprint": "d699efaaebe6873af9bdfb643e7bac691b8a6e3bd5f10d587027b820f772c607",
+  "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
   "first_run_at": "2026-12-28T22:29:42Z",
-  "last_changed_at": "2026-12-28T22:29:42Z",
-  "last_run_at": "2026-12-28T22:29:42Z",
+  "last_changed_at": "2026-12-28T22:50:30Z",
+  "last_run_at": "2026-12-28T22:50:30Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 1,
+  "run_count": 2,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",
