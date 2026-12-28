@@ -1,7 +1,7 @@
 {
- "config_sha256": "b73dbd7c0a5f2c9dbb5989762a572739e24a347346ab87ef2c40496d79c88421",
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
  "evidence": {
-  "config_sha256": "b73dbd7c0a5f2c9dbb5989762a572739e24a347346ab87ef2c40496d79c88421",
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
   "inputs": {
    "description": "Build terminal programs live from CompleteTech stream viewers' ideas with a swarm of AI coding sessions.",
    "icon_sha256": "570ad64ecf6bd81b6f38fa2143c6eda263e65e9f22f7a9d20add5733f94def2a",
@@ -10,14 +10,18 @@
    "override_sha256": "8b9f6560f4807a01b51272dea2643e4a6ab7d8ab80cb7e685be089a698620d04",
    "owner": "CompleteTech-Streaming",
    "repo": "audience-ideas",
-   "topics": [],
+   "topics": [
+    "completetech",
+    "python",
+    "workspace"
+   ],
    "type": "workspace",
    "visibility": "public"
   },
   "missing": [],
   "outputs": {
    "README.md": {
-    "sha256": "8bc548f8677616a5d70db003a7d5fc553b4038b4f7daf93c99a21c619eba87ed"
+    "sha256": "d459fe73f090d94a1f5d6d2c9db9a1477b1a74cc205bbe91e8262d479df926ae"
    },
    "docs/images/banner.png": {
     "sha256": "0126c24735f98d79f3aec9402daa385a89910bde3c549f9cdc3919e379362005"
@@ -30,7 +34,7 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
+ "fingerprint": "19f5990a8f68e476a20043f515a600c4155f226e48830857e76a2a743a1786e1",
  "inputs": {
   "description": "Build terminal programs live from CompleteTech stream viewers' ideas with a swarm of AI coding sessions.",
   "icon_sha256": "570ad64ecf6bd81b6f38fa2143c6eda263e65e9f22f7a9d20add5733f94def2a",
@@ -39,16 +43,20 @@
   "override_sha256": "8b9f6560f4807a01b51272dea2643e4a6ab7d8ab80cb7e685be089a698620d04",
   "owner": "CompleteTech-Streaming",
   "repo": "audience-ideas",
-  "topics": [],
+  "topics": [
+   "completetech",
+   "python",
+   "workspace"
+  ],
   "type": "workspace",
   "visibility": "public"
  },
  "outputs": {
   "README.md": {
-   "bytes": 3319,
-   "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
+   "bytes": 3307,
+   "fingerprint": "19f5990a8f68e476a20043f515a600c4155f226e48830857e76a2a743a1786e1",
    "repository_id": 1512080320,
-   "sha256": "8bc548f8677616a5d70db003a7d5fc553b4038b4f7daf93c99a21c619eba87ed"
+   "sha256": "d459fe73f090d94a1f5d6d2c9db9a1477b1a74cc205bbe91e8262d479df926ae"
   },
   "banner.png": {
    "bytes": 149413,
@@ -87,7 +95,7 @@
      "text": "MIT"
     }
    ],
-   "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
+   "fingerprint": "19f5990a8f68e476a20043f515a600c4155f226e48830857e76a2a743a1786e1",
    "icon_source": "repo",
    "px": [
     2560,
@@ -99,18 +107,18 @@
   },
   "card.svg": {
    "bytes": 23603,
-   "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
+   "fingerprint": "19f5990a8f68e476a20043f515a600c4155f226e48830857e76a2a743a1786e1",
    "repository_id": 1512080320,
    "sha256": "1d7def476147eafdab89345c260f87272740c93e52824bad1e3f1cbee57fcbc7"
   }
  },
  "provenance": {
-  "fingerprint": "0060ff3324e43501f3f210b649c704eb65bf4236f1db55f3cd2a2a4fd921d1ea",
+  "fingerprint": "19f5990a8f68e476a20043f515a600c4155f226e48830857e76a2a743a1786e1",
   "first_run_at": "2026-12-28T22:29:42Z",
-  "last_changed_at": "2026-12-28T22:50:30Z",
-  "last_run_at": "2026-12-28T22:50:30Z",
+  "last_changed_at": "2026-12-28T23:04:11Z",
+  "last_run_at": "2026-12-28T23:04:11Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 2,
+  "run_count": 3,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",

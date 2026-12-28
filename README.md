@@ -5,7 +5,7 @@
 <!-- showcase:banner:end -->
 
 <!-- showcase:nav:start -->
-**CompleteTech Streaming** · [All repositories](https://github.com/CompleteTech-Streaming) · [Contributing](https://github.com/CompleteTech-Streaming/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-Streaming/.github/blob/main/SECURITY.md)
+**CompleteTech Streaming** · [All repositories](https://github.com/CompleteTech-Streaming) · [Contributing](https://github.com/CompleteTech-LLC/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC/.github/blob/main/SECURITY.md)
 <!-- showcase:nav:end -->
 
 <div align="center">
